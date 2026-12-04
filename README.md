@@ -1,7 +1,7 @@
-# Violai V3.1
+# VIOLA-AI V3.1
 [Viola-Unet](https://arxiv.org/abs/2208.06313) is the winning solution for the validation dataset in the 2022 Intracranial Hemorrhage Segmentation challenge ([INSTANCE 2022](https://instance.grand-challenge.org/)). It is a state-of-the-art deep learning model designed for automated segmentation of intracranial hemorrhage (ICH) on head CT scans.
 
-Violai v3.1 builds on this foundation with:
+VIOLA-AI v3.1 builds on this foundation with:
 - Retrained Viola-Unet models using an expanded and more diverse dataset
 - Architecture enhancements for improved multi-class ICH segmentation
 - A production-ready environment for research, experimentation, and clinical-workflow prototyping
@@ -15,7 +15,7 @@ This project uses **dual licensing** to respect the open-source dependencies and
 | **Source code** | [Apache 2.0](LICENSE) | Research, education, and commercial use* |
 | **Pre-trained weights & Docker images** | [CC BY-NC-ND 4.0](MODEL_LICENSE.md) | **Academic and non-commercial research only** |
 
-Violai v3.1 provides pre-trained ViolaNet models capable of comprehensive ICH analysis, including subtype classification across EDH, SDH, SAH, IPH, and IVH. The system uses an ensemble of five specialized 3D convolutional neural networks, each trained on heterogeneous medical imaging cohorts, to deliver robust hemorrhage detection and high-fidelity volumetric analysis.
+VIOLA-AI v3.1 provides pre-trained ViolaNet models capable of comprehensive ICH analysis, including subtype classification across EDH, SDH, SAH, IPH, and IVH. The system uses an ensemble of five specialized 3D convolutional neural networks, each trained on heterogeneous medical imaging cohorts, to deliver robust hemorrhage detection and high-fidelity volumetric analysis.
 
 ## Key Features
 - 🧠 **Multi-model Ensemble**: 5 pre-trained ViolaNet variants for comprehensive ICH analysis
@@ -70,7 +70,7 @@ https://github.com/user-attachments/assets/d69a5556-da5d-4822-9b5e-9a2c007be1c6
 
 ---
 
-## 🧪 Run Violai v3.1 in Docker
+## 🧪 Run VIOLA-AI v3.1 in Docker
 
 ### 🔽 1. Download Docker Image
 - [violai-3-1.tar.gz (Docker Image)](https://e.pcloud.link/publink/show?code=XZKnUAZc8peY7pY16jtikDqqmIR6uzaOmI7)
